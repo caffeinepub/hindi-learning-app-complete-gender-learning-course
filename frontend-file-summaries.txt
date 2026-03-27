@@ -1,0 +1,21 @@
+{
+  "frontend/src/App.tsx": "Main application component managing authentication state, routing between all 5 modules (lessons and activities), profile setup modal, and overall layout with header and footer.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profile management, progress tracking with timeSpent parameter, activity results, and score retrieval with proper cache invalidation.",
+  "frontend/src/components/Header.tsx": "Application header with branding, user profile display, and Internet Identity login/logout functionality.",
+  "frontend/src/components/Footer.tsx": "Simple footer component with copyright notice and caffeine.ai attribution link.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile creation with updated UserProfile structure including level, achievements, and lastActivity fields.",
+  "frontend/src/pages/HomePage.tsx": "Landing page displaying all 5 modules with progression tracking, module unlocking system based on completion, overall course progress statistics, and module cards with start buttons.",
+  "frontend/src/pages/LessonPage.tsx": "Educational content page explaining masculine and feminine gender concepts with audio-enabled examples and common patterns.",
+  "frontend/src/pages/ActivityPage.tsx": "Interactive quiz component with image cards, gender selection buttons, real-time feedback, progress tracking, and score calculation with star-based rewards.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring warm orange-pink-purple gradient theme for both light and dark modes.",
+  "frontend/src/pages/Module1Lesson.tsx": "Educational content page for Module 1 explaining masculine and feminine gender concepts with audio-enabled examples and common patterns.",
+  "frontend/src/pages/Module1Activity.tsx": "Interactive quiz component for Module 1 with image cards, gender selection buttons, real-time feedback, progress tracking, and score calculation with star-based rewards including timeSpent tracking.",
+  "frontend/src/pages/Module2Lesson.tsx": "Educational content page for Module 2 teaching adjective-noun gender agreement with audio examples of adjective pairs (बड़ा/बड़ी, अच्छा/अच्छी, etc.).",
+  "frontend/src/pages/Module2Activity.tsx": "Interactive drag-and-drop adjective matching activity with 6 questions, visual feedback, audio support, and expanded adjective options including बड़ा/बड़ी, अच्छा/अच्छी, नया/नई, and छोटा/छोटी with real-time scoring and progress tracking.",
+  "frontend/src/pages/Module3Lesson.tsx": "Educational content page for Module 3 explaining possessive pronoun agreement (मेरा/मेरी) with audio examples and contextual usage.",
+  "frontend/src/pages/Module3Activity.tsx": "Interactive activity for Module 3 where learners choose correct possessive pronouns (मेरा/मेरी) to match nouns with visual feedback and scoring.",
+  "frontend/src/pages/Module4Lesson.tsx": "Educational content page for Module 4 teaching subject-verb gender agreement with verb ending patterns (–ता है/–ती है) and examples.",
+  "frontend/src/pages/Module4Activity.tsx": "Verb ending selection activity with 4 questions including animated water/river visuals, subject-verb gender agreement practice with ता है/ती है endings, audio feedback, and comprehensive explanations for each answer.",
+  "frontend/src/pages/Module5Lesson.tsx": "Educational content page for Module 5 explaining rules and exceptions in Hindi gender with categories like rivers, water-related words, and body parts.",
+  "frontend/src/pages/Module5Activity.tsx": "Comprehensive rules and exceptions sorting game with 9 cards including नदी, पानी, ब्रह्मपुत्र, आदमी, रात, सूर्य, and कुर्सी, featuring images, audio pronunciation, detailed explanations, and celebratory course completion messaging."
+}
